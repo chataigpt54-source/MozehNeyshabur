@@ -1,0 +1,10 @@
+{
+  "name": "neyshabur-martyrs-museum",
+  "version": "1.0.0",
+  "description": "موزه سه‌بعدی شهدای نیشابور — روایت ۱۵ زندگی، ۱۵ خاطره، یک تاریخ",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
